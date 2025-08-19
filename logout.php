@@ -10,7 +10,7 @@ session_destroy();
 
 // Tạo session mới để hiển thị thông báo
 session_start();
-$_SESSION['logout_success'] = 'Đăng xuất thành công! Tạm biệt ' . $user_name . '!';
+$_SESSION['logout_success'] = 'Logged out successfully! Goodbye ' . $user_name . '!';
 
 // Redirect về trang chủ
 header('Location: index.php');

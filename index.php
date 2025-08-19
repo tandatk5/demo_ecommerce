@@ -189,18 +189,6 @@ include 'header.php';
                   <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#new-arrival" type="button">New
                     Arrival</button>
                 </li>
-                <li class="nav-item" role="presentation">
-                  <button class="nav-link" data-bs-toggle="pill" data-bs-target="#best-sellar" type="button">Best
-                    Seller</button>
-                </li>
-                <li class="nav-item" role="presentation">
-                  <button class="nav-link" data-bs-toggle="pill" data-bs-target="#trending-product"
-                    type="button">Trending</button>
-                </li>
-                <li class="nav-item" role="presentation">
-                  <button class="nav-link" data-bs-toggle="pill" data-bs-target="#special-offer" type="button">Special
-                    Offer</button>
-                </li>
               </ul>
             </div>
           </div>
